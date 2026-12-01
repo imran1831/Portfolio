@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abdul Imran | Full Stack Developer</title>
+<title>Abdul Imran | Software Developer</title>
+<meta name="description" content="Abdul Imran — B.Tech IT 2027 graduate candidate. Full-stack and backend projects using MERN, Python, FastAPI and machine learning.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
@@ -241,7 +242,26 @@ footer{border-top:1px solid var(--border);padding:40px;text-align:center;color:v
   .nav-links{display:none}
   #hero{padding:100px 20px 60px}
 }
+
+/* Portfolio update */
+#hero{max-width:1200px;padding-inline:clamp(20px,5vw,80px)}
+.skill-list{display:flex;flex-direction:row;flex-wrap:wrap;gap:8px}
+.skill-item{padding:7px 10px;background:rgba(99,102,241,.08);border:1px solid rgba(99,102,241,.18);border-radius:8px}
+.skill-name{color:var(--text-primary);font-size:13px}
+.project-card-wide{grid-column:1/-1;cursor:default}
+.project-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 24px;max-width:680px}
+.project-metric{padding:16px;border:1px solid var(--border);border-radius:12px;background:rgba(5,8,22,.45);display:flex;flex-direction:column;gap:4px}
+.project-metric strong{font-family:'Syne',sans-serif;font-size:26px;color:var(--cyan)}
+.project-metric span{font-size:12px;color:var(--text-secondary)}
+.project-text-link{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:13px;color:var(--cyan);font-weight:600;text-decoration:none}
+.project-text-link:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+@media(max-width:900px){#hero{gap:36px}.project-card-wide{grid-column:auto}.reveal.left,.reveal.right{transform:translateY(24px)}.reveal.left.visible,.reveal.right.visible{transform:none}}
+@media(max-width:600px){.hero-stats{gap:18px;flex-wrap:wrap}.project-card{padding:22px}.project-metrics{gap:6px}.project-metric{padding:9px}.project-metric strong{font-size:21px}.project-metric span{font-size:11px}.skills-grid,.certs-grid{grid-template-columns:minmax(0,1fr)}.contact-form{padding:22px}.contact-value{overflow-wrap:anywhere}.contact-item>div:last-child{min-width:0}.timeline-item{padding-left:12px}}
+@media(pointer:coarse){body{cursor:auto}#cursor-dot,#cursor-ring{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none}.marquee-track,.photo-avatar,.photo-ring,.hero-name .grad{animation:none}}
 </style>
+<noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}body{cursor:auto}</style></noscript>
 </head>
 <body>
 
@@ -270,7 +290,7 @@ footer{border-top:1px solid var(--border);padding:40px;text-align:center;color:v
 <main>
 
 <!-- HERO -->
-<section id="hero" style="max-width:100%;padding:0 clamp(20px,5vw,80px);min-height:100vh;display:flex;align-items:center;gap:80px">
+<section id="hero">
   <div class="hero-content">
     <div class="hero-eyebrow"><span></span>Available for Opportunities</div>
     <h1 class="hero-name">
@@ -278,11 +298,11 @@ footer{border-top:1px solid var(--border);padding:40px;text-align:center;color:v
       <div class="grad">Abdul Imran</div>
     </h1>
     <div class="hero-title"><span id="typed-text"></span><span class="typing-cursor"></span></div>
-    <p class="hero-desc">Computer Science undergraduate passionate about building scalable full-stack applications and intelligent systems. Experienced in MERN stack, ML integration, OAuth, payment gateways, and cloud platforms.</p>
+    <p class="hero-desc">Final-year B.Tech Information Technology student (2027) building full-stack applications and backend APIs. My projects cover event management, secure payments, machine learning, and industrial equipment failure prediction.</p>
     <div class="hero-stats">
-      <div class="hero-stat"><div class="hero-stat-num">2+</div><div class="hero-stat-label">Projects Deployed</div></div>
-      <div class="hero-stat"><div class="hero-stat-num">3+</div><div class="hero-stat-label">Certifications</div></div>
-      <div class="hero-stat"><div class="hero-stat-num">7.76</div><div class="hero-stat-label">Current CGPA</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">3</div><div class="hero-stat-label">Featured Projects</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">145+</div><div class="hero-stat-label">LeetCode Problems</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">7.86</div><div class="hero-stat-label">Current CGPA</div></div>
     </div>
     <div class="hero-cta">
       <a href="#projects" class="btn-primary">&#128196; View Projects</a>
@@ -328,6 +348,8 @@ footer{border-top:1px solid var(--border);padding:40px;text-align:center;color:v
     <span class="marquee-item">MySQL</span>
     <span class="marquee-item">Git & GitHub</span>
     <span class="marquee-item">Machine Learning</span>
+    <span class="marquee-item">FastAPI</span>
+    <span class="marquee-item">scikit-learn</span>
     <span class="marquee-item">Full Stack Dev</span>
     <span class="marquee-item">React.js</span>
     <span class="marquee-item">Node.js</span>
@@ -344,6 +366,8 @@ footer{border-top:1px solid var(--border);padding:40px;text-align:center;color:v
     <span class="marquee-item">MySQL</span>
     <span class="marquee-item">Git & GitHub</span>
     <span class="marquee-item">Machine Learning</span>
+    <span class="marquee-item">FastAPI</span>
+    <span class="marquee-item">scikit-learn</span>
     <span class="marquee-item">Full Stack Dev</span>
   </div>
 </div>
@@ -360,12 +384,13 @@ footer{border-top:1px solid var(--border);padding:40px;text-align:center;color:v
     <div class="about-info reveal right">
       <span class="section-tag">About Me</span>
       <h2 class="section-title">Crafting <span class="accent">Experiences</span> Through Code</h2>
-      <p>I'm a 4th-year B.Tech Information Technology student at Malla Reddy Engineering College, Hyderabad, with a CGPA of 7.76. I specialize in building end-to-end web applications that blend clean architecture with real-world impact.</p>
-      <p>From hackathon platforms handling event ticketing to dropout prediction systems powered by machine learning, I love solving complex problems with elegant solutions. I've deployed production-ready applications integrating OAuth, payment gateways, RESTful APIs, and ML models.</p>
-      <p>Currently exploring opportunities in Full Stack Development — building, learning, and shipping every day.</p>
+      <p>I'm a final-year B.Tech Information Technology student at Malla Reddy Engineering College, Hyderabad, graduating in May 2027 with a current CGPA of 7.86/10. I build full-stack applications and REST APIs using JavaScript, Python, and the MERN stack.</p>
+      <p>My projects include a hackathon management platform with secure payments, a student dropout prediction system, and an industrial predictive maintenance API built with FastAPI and Random Forest models.</p>
+      <p>I have solved 145+ LeetCode problems and am seeking software engineering, backend development, and full-stack internship or entry-level opportunities.</p>
       <div class="about-tags">
         <span class="about-tag">MERN Stack</span>
         <span class="about-tag">ML Integration</span>
+        <span class="about-tag">FastAPI</span>
         <span class="about-tag">OAuth 2.0</span>
         <span class="about-tag">Cloud Platforms</span>
         <span class="about-tag">DSA</span>
@@ -381,67 +406,71 @@ footer{border-top:1px solid var(--border);padding:40px;text-align:center;color:v
   <div class="reveal">
     <span class="section-tag">Technical Skills</span>
     <h2 class="section-title">My <span class="accent">Tech Stack</span></h2>
-    <p class="section-desc">A curated set of tools and technologies I use to build high-quality, production-ready applications.</p>
+    <p class="section-desc">Technologies I use in projects, coursework, and software development practice.</p>
   </div>
   <div class="skills-grid">
     <div class="skill-card reveal">
       <div class="skill-cat-icon" style="background:rgba(99,102,241,0.15)">💻</div>
       <div class="skill-cat-title">Programming Languages</div>
       <div class="skill-list">
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">JavaScript</span><span class="skill-pct">90%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#6366F1,#06B6D4)" data-width="90"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">Java</span><span class="skill-pct">80%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#6366F1,#EC4899)" data-width="80"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">Python</span><span class="skill-pct">75%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#F59E0B,#06B6D4)" data-width="75"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">SQL</span><span class="skill-pct">80%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#06B6D4,#6366F1)" data-width="80"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">HTML / CSS</span><span class="skill-pct">92%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#EC4899,#F59E0B)" data-width="92"></div></div></div>
+        <div class="skill-item"><span class="skill-name">JavaScript</span></div>
+        <div class="skill-item"><span class="skill-name">Java</span></div>
+        <div class="skill-item"><span class="skill-name">Python</span></div>
+        <div class="skill-item"><span class="skill-name">SQL</span></div>
+        <div class="skill-item"><span class="skill-name">HTML / CSS</span></div>
       </div>
     </div>
     <div class="skill-card reveal">
       <div class="skill-cat-icon" style="background:rgba(6,182,212,0.15)">⚛️</div>
       <div class="skill-cat-title">Frontend Development</div>
       <div class="skill-list">
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">React.js</span><span class="skill-pct">88%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#06B6D4,#6366F1)" data-width="88"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">Bootstrap</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#6366F1,#EC4899)" data-width="85"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">Responsive Design</span><span class="skill-pct">90%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#EC4899,#06B6D4)" data-width="90"></div></div></div>
+        <div class="skill-item"><span class="skill-name">React.js</span></div>
+        <div class="skill-item"><span class="skill-name">Bootstrap</span></div>
+        <div class="skill-item"><span class="skill-name">Responsive Design</span></div>
       </div>
     </div>
     <div class="skill-card reveal">
       <div class="skill-cat-icon" style="background:rgba(245,158,11,0.15)">🛠️</div>
       <div class="skill-cat-title">Backend Development</div>
       <div class="skill-list">
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">Node.js</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#F59E0B,#6366F1)" data-width="85"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">Express.js</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#6366F1,#F59E0B)" data-width="85"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">REST APIs</span><span class="skill-pct">88%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#06B6D4,#F59E0B)" data-width="88"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">JWT / OAuth 2.0</span><span class="skill-pct">82%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#EC4899,#6366F1)" data-width="82"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Node.js</span></div>
+        <div class="skill-item"><span class="skill-name">Express.js</span></div>
+        <div class="skill-item"><span class="skill-name">FastAPI</span></div>
+        <div class="skill-item"><span class="skill-name">REST APIs</span></div>
+        <div class="skill-item"><span class="skill-name">JWT / OAuth 2.0</span></div>
       </div>
     </div>
     <div class="skill-card reveal">
       <div class="skill-cat-icon" style="background:rgba(236,72,153,0.15)">🗄️</div>
       <div class="skill-cat-title">Databases & Tools</div>
       <div class="skill-list">
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">MongoDB</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#EC4899,#F59E0B)" data-width="85"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">MySQL</span><span class="skill-pct">80%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#06B6D4,#EC4899)" data-width="80"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">Git & GitHub</span><span class="skill-pct">88%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#6366F1,#06B6D4)" data-width="88"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">Postman</span><span class="skill-pct">82%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#F59E0B,#EC4899)" data-width="82"></div></div></div>
+        <div class="skill-item"><span class="skill-name">MongoDB</span></div>
+        <div class="skill-item"><span class="skill-name">MySQL</span></div>
+        <div class="skill-item"><span class="skill-name">Git & GitHub</span></div>
+        <div class="skill-item"><span class="skill-name">Postman</span></div>
       </div>
     </div>
     <div class="skill-card reveal">
       <div class="skill-cat-icon" style="background:rgba(99,102,241,0.15)">☁️</div>
       <div class="skill-cat-title">Cloud & AI/ML</div>
       <div class="skill-list">
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">Microsoft Azure</span><span class="skill-pct">78%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#6366F1,#06B6D4)" data-width="78"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">Oracle OCI</span><span class="skill-pct">72%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#F59E0B,#EC4899)" data-width="72"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">ML Integration</span><span class="skill-pct">75%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#06B6D4,#6366F1)" data-width="75"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">Generative AI Tools</span><span class="skill-pct">80%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#EC4899,#06B6D4)" data-width="80"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Microsoft Azure</span></div>
+        <div class="skill-item"><span class="skill-name">Oracle OCI</span></div>
+        <div class="skill-item"><span class="skill-name">ML Integration</span></div>
+        <div class="skill-item"><span class="skill-name">scikit-learn</span></div>
+        <div class="skill-item"><span class="skill-name">Random Forest</span></div>
+        <div class="skill-item"><span class="skill-name">Feature Engineering</span></div>
+        <div class="skill-item"><span class="skill-name">Generative AI Tools</span></div>
       </div>
     </div>
     <div class="skill-card reveal">
       <div class="skill-cat-icon" style="background:rgba(6,182,212,0.15)">🧠</div>
       <div class="skill-cat-title">CS Fundamentals</div>
       <div class="skill-list">
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">Data Structures & Algorithms</span><span class="skill-pct">82%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#06B6D4,#F59E0B)" data-width="82"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">OOP</span><span class="skill-pct">85%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#6366F1,#EC4899)" data-width="85"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">DBMS</span><span class="skill-pct">80%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#EC4899,#6366F1)" data-width="80"></div></div></div>
-        <div class="skill-item"><div class="skill-row"><span class="skill-name">Computer Networks</span><span class="skill-pct">75%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="background:linear-gradient(90deg,#F59E0B,#06B6D4)" data-width="75"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Data Structures & Algorithms</span></div>
+        <div class="skill-item"><span class="skill-name">OOP</span></div>
+        <div class="skill-item"><span class="skill-name">DBMS</span></div>
+        <div class="skill-item"><span class="skill-name">Computer Networks</span></div>
       </div>
     </div>
   </div>
@@ -451,8 +480,8 @@ footer{border-top:1px solid var(--border);padding:40px;text-align:center;color:v
 <section id="projects">
   <div class="reveal">
     <span class="section-tag">Featured Work</span>
-    <h2 class="section-title">Production-Ready <span class="accent">Projects</span></h2>
-    <p class="section-desc">End-to-end applications built, deployed, and live — not just portfolio pieces.</p>
+    <h2 class="section-title">Selected <span class="accent">Projects</span></h2>
+    <p class="section-desc">Explore my full-stack applications and machine learning projects, with source code and live demos where available.</p>
   </div>
   <div class="projects-grid">
     <div class="project-card reveal left">
@@ -519,6 +548,39 @@ footer{border-top:1px solid var(--border);padding:40px;text-align:center;color:v
         <span class="project-tag">REST API</span>
       </div>
     </div>
+    <article class="project-card project-card-wide reveal" id="predictive-maintenance">
+      <div class="project-top">
+        <div class="project-icon" style="background:rgba(245,158,11,0.15)" aria-hidden="true">⚙️</div>
+        <div class="project-links">
+          <a href="https://github.com/imran1831/predictive-maintenance-iot" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="GitHub Repository" aria-label="Predictive maintenance GitHub repository">↗</a>
+        </div>
+      </div>
+      <div class="project-name">Predictive Maintenance IoT</div>
+      <div class="project-subtitle">Industrial Machine Failure Prediction | Machine Learning &amp; FastAPI</div>
+      <p class="project-desc">An ML-powered backend that analyzes machine operating conditions to estimate equipment failure risk and identify possible failure types, helping prioritize maintenance before breakdowns.</p>
+      <div class="project-metrics">
+        <div class="project-metric"><strong>10,000</strong><span>Dataset records</span></div>
+        <div class="project-metric"><strong>5</strong><span>Engineered features</span></div>
+        <div class="project-metric"><strong>3</strong><span>Risk levels</span></div>
+      </div>
+      <div class="project-features">
+        <div class="project-feature">Used the AI4I 2020 predictive maintenance dataset with temperature, rotational speed, torque, and tool wear inputs.</div>
+        <div class="project-feature">Engineered five features, including temperature difference, thermal stress ratio, mechanical power proxy, load-to-speed ratio, and wear-load interaction.</div>
+        <div class="project-feature">Built Random Forest models for machine failure prediction and multi-output failure mode classification.</div>
+        <div class="project-feature">Exposed a FastAPI /predict endpoint returning failure probability, LOW / MEDIUM / HIGH risk, and predicted failure modes.</div>
+      </div>
+      <div class="project-tags">
+        <span class="project-tag">Python</span>
+        <span class="project-tag">FastAPI</span>
+        <span class="project-tag">scikit-learn</span>
+        <span class="project-tag">Random Forest</span>
+        <span class="project-tag">Machine Learning</span>
+        <span class="project-tag">Feature Engineering</span>
+        <span class="project-tag">REST API</span>
+        <span class="project-tag">IoT Analytics</span>
+      </div>
+      <a href="https://github.com/imran1831/predictive-maintenance-iot" target="_blank" rel="noopener noreferrer" class="project-text-link">View GitHub Repository →</a>
+    </article>
   </div>
 </section>
 
@@ -529,9 +591,9 @@ footer{border-top:1px solid var(--border);padding:40px;text-align:center;color:v
     <h2 class="section-title">Quick <span class="accent">Highlights</span></h2>
   </div>
   <div class="achievements-grid">
-    <div class="achievement-card reveal"><div class="achievement-num" data-target="2">0</div><div class="achievement-label">Full-Stack Apps Deployed</div></div>
+    <div class="achievement-card reveal"><div class="achievement-num" data-target="3">0</div><div class="achievement-label">Featured Projects</div></div>
     <div class="achievement-card reveal"><div class="achievement-num" data-target="3">0</div><div class="achievement-label">Industry Certifications</div></div>
-    <div class="achievement-card reveal"><div class="achievement-num" data-target="10">0</div><div class="achievement-label">Technologies Mastered</div></div>
+    <div class="achievement-card reveal"><div class="achievement-num" data-target="145" data-suffix="+">0</div><div class="achievement-label">LeetCode Problems Solved</div></div>
     <div class="achievement-card reveal"><div class="achievement-num" data-target="4">0</div><div class="achievement-label">Year of B.Tech</div></div>
   </div>
 </section>
@@ -551,7 +613,7 @@ footer{border-top:1px solid var(--border);padding:40px;text-align:center;color:v
         <div class="timeline-degree">Bachelor of Technology — Information Technology</div>
         <div class="timeline-institution">Malla Reddy Engineering College, Hyderabad, India</div>
         <div class="timeline-detail">Relevant Coursework: Data Structures, Algorithms, Database Management, Operating Systems, Computer Networks, Object-Oriented Programming</div>
-        <div class="timeline-cgpa">⭐ CGPA: 7.76</div>
+        <div class="timeline-cgpa">⭐ CGPA: 7.86</div>
       </div>
     </div>
     <div class="timeline-item reveal">
@@ -628,7 +690,7 @@ footer{border-top:1px solid var(--border);padding:40px;text-align:center;color:v
       <span class="profile-arrow">↗</span>
       <div class="profile-icon">⚡</div>
       <div class="profile-name">LeetCode</div>
-      <div class="profile-handle">@_imran_18</div>
+      <div class="profile-handle">@_imran_18 · 145+ problems solved</div>
     </a>
   </div>
 </section>
@@ -679,7 +741,9 @@ footer{border-top:1px solid var(--border);padding:40px;text-align:center;color:v
 
 <script>
 // LOADER
-window.addEventListener('load',()=>{setTimeout(()=>{document.getElementById('loader').classList.add('hidden')},2000)});
+const hideLoader=()=>document.getElementById('loader').classList.add('hidden');
+window.addEventListener('load',()=>setTimeout(hideLoader,1000));
+setTimeout(hideLoader,2500);
 
 // CURSOR
 const dot=document.getElementById('cursor-dot'),ring=document.getElementById('cursor-ring');
@@ -707,7 +771,7 @@ function drawParticles(){
     if(p.x<0||p.x>W)p.vx*=-1;
     if(p.y<0||p.y>H)p.vy*=-1;
     const dx=p.x-mouseX,dy=p.y-mouseY,dist=Math.sqrt(dx*dx+dy*dy);
-    if(dist<120){p.vx+=dx/dist*0.02;p.vy+=dy/dist*0.02}
+    if(dist>0&&dist<120){p.vx+=dx/dist*0.02;p.vy+=dy/dist*0.02}
     ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
     ctx.fillStyle='rgba(99,102,241,0.5)';ctx.fill();
   });
@@ -720,7 +784,7 @@ function drawParticles(){
 drawParticles();
 
 // TYPING
-const roles=['Full Stack Developer','MERN Stack Engineer','ML Integrator','Problem Solver'];
+const roles=['Software Developer','Full Stack Developer','Backend Developer','Machine Learning Enthusiast'];
 let ri=0,ci=0,deleting=false,pause=0;
 function type(){
   const el=document.getElementById('typed-text');
@@ -742,18 +806,12 @@ const observer=new IntersectionObserver(entries=>{
 },{threshold:0.1,rootMargin:'0px 0px -60px 0px'});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 
-// SKILL BARS
-const barObserver=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.skill-bar-fill').forEach(b=>{b.style.width=b.dataset.width+'%'});barObserver.unobserve(e.target)}});
-},{threshold:0.3});
-document.querySelectorAll('.skill-card').forEach(el=>barObserver.observe(el));
-
 // COUNTERS
 const counterObserver=new IntersectionObserver(entries=>{
   entries.forEach(e=>{if(e.isIntersecting){
     const el=e.target;const target=parseInt(el.dataset.target);let cur=0;
     const step=Math.max(1,Math.ceil(target/40));
-    const t=setInterval(()=>{cur=Math.min(cur+step,target);el.textContent=cur;if(cur>=target)clearInterval(t)},40);
+    const t=setInterval(()=>{cur=Math.min(cur+step,target);el.textContent=cur+(cur>=target?(el.dataset.suffix||''):'');if(cur>=target)clearInterval(t)},40);
     counterObserver.unobserve(el);
   }});
 },{threshold:0.5});
